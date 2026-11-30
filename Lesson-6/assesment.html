@@ -1,0 +1,65 @@
+<h1>Book Donation Form</h1>
+
+<form>
+
+    <!-- PART 1: Donor Details -->
+    <fieldset>
+        <legend>Donor Details</legend>
+
+        <label for="name">Your Name</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="donor-id">Donor ID</label><br>
+        <input type="password" id="donor-id" name="donor-id"><br><br>
+
+        <label for="donation-date">Donation Date</label><br>
+        <input type="date" id="donation-date" name="donation-date">
+    </fieldset>
+
+
+    <!-- PART 2 & 3: Book Details -->
+    <fieldset>
+        <legend>Book Details</legend>
+
+        <label for="book-category">Book Category</label><br>
+        <select id="book-category" name="book-category">
+            <option>Fiction</option>
+            <option>Science</option>
+            <option>History</option>
+            <option>Education</option>
+        </select><br><br>
+
+        <p>Book Condition</p>
+        <input type="radio" id="like-new" name="book-condition" value="Like New">
+        <label for="like-new">Like New</label><br>
+
+        <input type="radio" id="good" name="book-condition" value="Good">
+        <label for="good">Good</label><br>
+
+        <input type="radio" id="used" name="book-condition" value="Used">
+        <label for="used">Used</label><br><br>
+
+        <!-- PART 3: Title or notes -->
+        <label for="book-notes">Book Title / Notes</label><br>
+        <textarea id="book-notes" name="book-notes" rows="4" cols="40"></textarea>
+    </fieldset>
+
+
+    <!-- PART 4: Drop-off days and button -->
+    <fieldset>
+        <legend>Drop-Off Day</legend>
+
+        <input type="checkbox" id="monday" name="dropoff" value="Monday">
+        <label for="monday">Monday</label><br>
+
+        <input type="checkbox" id="wednesday" name="dropoff" value="Wednesday">
+        <label for="wednesday">Wednesday</label><br>
+
+        <input type="checkbox" id="friday" name="dropoff" value="Friday">
+        <label for="friday">Friday</label>
+    </fieldset>
+
+    <br>
+    <button type="submit">Donate My Book</button>
+
+</form>
